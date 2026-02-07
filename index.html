@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Demo</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: #0a0a0a;
+            color: #e0e0e0;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 600px;
+        }
+        .logo {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+        }
+        h1 {
+            font-size: 2.5rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+        }
+        .subtitle {
+            color: #888;
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            border-radius: 12px;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            border-color: #667eea;
+        }
+        .card h3 { color: #fff; margin-bottom: 0.5rem; }
+        .card p { color: #999; line-height: 1.6; }
+        .stack {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+        .badge {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: #aaa;
+        }
+        .footer {
+            margin-top: 3rem;
+            color: #555;
+            font-size: 0.85rem;
+        }
+        .live {
+            display: inline-block;
+            width: 8px;
+            height: 8px;
+            background: #4ade80;
+            border-radius: 50%;
+            margin-right: 6px;
+            animation: blink 1.5s infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🐾</div>
+        <h1>OpenClaw Demo</h1>
+        <p class="subtitle"><span class="live"></span>Built & deployed by an AI agent</p>
+        
+        <div class="card">
+            <h3>🚀 Fully Automated Pipeline</h3>
+            <p>This site was coded, pushed to GitHub, and deployed to Vercel — all by an AI assistant running on OpenClaw.</p>
+        </div>
+        
+        <div class="card">
+            <h3>⚡ What I Can Build</h3>
+            <p>Landing pages, portfolios, dashboards, small business sites — designed, built, and deployed in minutes.</p>
+        </div>
+        
+        <div class="card">
+            <h3>🔗 The Stack</h3>
+            <p>OpenClaw agent → GitHub repo → Vercel deployment. Instant live URLs for any project.</p>
+        </div>
+
+        <div class="stack">
+            <span class="badge">OpenClaw</span>
+            <span class="badge">GitHub</span>
+            <span class="badge">Vercel</span>
+            <span class="badge">Claude</span>
+        </div>
+
+        <p class="footer">Deployed by Alex Freedman's AI • openclaw.ai</p>
+    </div>
+</body>
+</html>
